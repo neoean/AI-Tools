@@ -28,6 +28,7 @@ A curated list of artificial intelligence (AI) tools.
 - Akkio - akkio.com
 - [Cursor](https://www.cursor.com/) - The AI Code Editor
 - [bolt.new](https://bolt.new/) - Prompt, run, edit & deploy web apps
+- [FlyPloy](https://flyploy.com/en) - A modern application deployment platform that simplifies global delivery with one-click deploys, Docker, and Kubernetes support.
 
 ## Research
 
